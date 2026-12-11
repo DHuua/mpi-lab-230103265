@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/mnt/c/Users/GUN/Downloads/MPI_Lab_mpi4py/mpi_lab/lab02_eager_probe.py", line 65, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
